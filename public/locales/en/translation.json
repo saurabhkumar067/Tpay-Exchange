@@ -1,0 +1,201 @@
+{
+  "globalPreferences": "Global preferences",
+  "theme": "Theme",
+  "auto": "Auto",
+  "language": "Language",
+  "english": "English",
+  "french": "French",
+  "spanish": "Spanish",
+  "Swap anytime": "Swap anytime",
+  "anywhere": "anywhere.",
+  "marketplaceDescription": "Trade crypto instantly with TPay Exchange. Secure. Fast. Decentralized.",
+  "marketplaceDescriptionSell":"Sell crypto directly with fiat or stablecoins. Funds are delivered to your wallet instantly.",
+  "marketplaceDescriptionBuy":"Buy crypto directly with fiat or stablecoins. Funds are delivered to your wallet instantly.",
+  "connect": "Connect",
+  "setting": "Setting",
+  "blog": "Blog",
+  "protocol": "Protocol",
+  "vote": "Vote",
+  "governance": "Governance",
+  "developers": "Developers",
+  "needhelp": "Need help?",
+  "helpcenter": "Help center",
+  "contactus": "Contact Us",
+  "legalPrivacy": "Legal & Privacy",
+  "yourPrivacyChoices": "Your Privacy Choices",
+  "privacyPolicy": "Privacy Policy",
+  "termsOfService": "Terms of Service",
+  "trade": "Trade",
+  "swap": "Swap",
+  "limit": "Limit",
+  "buy": "Buy",
+  "sell": "Sell",
+  "explore": "Explore",
+  "tokens": "Tokens",
+  "pools": "Pools",
+  "transactions": "Transactions",
+  "pool": "Pool",
+  "viewPositions": "View positions",
+  "createPosition": "Create position",
+  "searchPlaceholder": "Search tokens and pools",
+  "about": "About",
+  "career": "Career",
+  "contact": "Contact",
+  "termsOfUse": "Terms of Use",
+  "rightsReserved": "© 2025 Tpay Exchange. All rights reserved.",
+  "selecttoken": "Select token",
+  "getstarted": "Get started",
+  "search": {
+    "placeholder": "Search tokens and pools"
+  },
+  "filters": {
+    "all": "All",
+    "token": "Token",
+    "pools": "Pools"
+  },
+  "tokens24": {
+    "byVolume": "Tokens by 24H volume"
+  },
+  "pools24": {
+    "byVolume": "Pools by 24H volume"
+  },
+  "actions": {
+    "copyAddress": "Copy address",
+    "addressCopied": "Address copied!",
+    "swap": "Swap",
+    "send": "Send",
+    "share": "Share"
+  },
+  "liquidity": {
+    "title": "Liquidity",
+    "description": "You can earn trading fees by providing liquidity for trading pairs.",
+    "tabs": {
+      "yourLiquidity": "Your Liquidity",
+      "overview": "Overview"
+    },
+    "positions": "Your Positions"
+  },
+  "emptyLiquidity": {
+    "title": "No liquidity found",
+    "description": "Deposit liquidity to earn rewards",
+    "button": "Add Liquidity"
+  },
+  "liquidityTable": {
+    "pairs": "Pairs",
+    "myShare": "My Share",
+    "totalLiquidity": "Total Liquidity",
+    "apr": "APR",
+    "earnedFees": "Earned Fees"
+  },
+  "liquidityRow": {
+    "noPair": "No Pair",
+    "noShare": "No Share",
+    "noLiquidity": "No Liquidity",
+    "noApr": "No APR",
+    "noFees": "No Fees"
+  },
+  "buyAnytime": "Buy anytime",
+  "sellAnytime":"Sell anytime",
+  "settings": {
+    "title": "Settings",
+    "slippageTolerance": "Slippage Tolerance",
+    "slippageDesc": "Your transaction will revert if the price changes unfavorably by more than this percentage.",
+    "transactionDeadline": "Transaction Deadline",
+    "transactionDeadlineDesc": "Your transaction will revert if it is pending for more than this many minutes.",
+    "interfaceLanguage": "Interface Language",
+    "theme": "Theme",
+    "dark": "Dark",
+    "light": "Light",
+    "save": "Save"
+  },
+  "wallet": {
+    "title": "Connect Wallet",
+    "connect": "Connect",
+    "metamaskDesc": "Connect with your browser wallet",
+    "walletconnectDesc": "Connect with WalletConnect",
+    "ledgerDesc": "Connect with your Ledger hardware wallet",
+    "trustDesc": "Connect with your Trust wallet",
+    "coinbaseDesc": "Connect with your Coinbase wallet",
+    "trezorDesc": "Connect with your Trezor hardware wallet"
+  },
+  "poolAna": {
+    "title": "Pool Analytics",
+    "subtitle": "Detailed performance metrics for your liquidity pool",
+    "overview": "Pool Overview",
+    "liquidity": "Total Liquidity",
+    "volume24h": "24h Trading Volume",
+    "volume7d": "7d Trading Volume",
+    "apr": "APR",
+    "historical": "Historical Performance",
+    "liquidityOverTime": "Liquidity Over Time",
+    "volumeOverTime": "Volume Over Time",
+    "aprOverTime": "APR Over Time",
+    "last7days": "Last 7 Days",
+    "contributions": "User Contributions",
+    "yourShare": "Your Share",
+    "liquidityProvided": "Liquidity Provided",
+    "feesEarned": "Fees Earned",
+    "impermanentLoss": "Impermanent Loss",
+    "composition": "Pool Composition",
+    "tokenRatio": "Token Ratio",
+    "current": "Current",
+    "tokenA": "Token A",
+    "tokenB": "Token B"
+  },
+  "notFound": {
+    "title": "Oops! The page you're looking for could not be found.",
+    "goToHomePage": "Go to Homepage",
+    "faqHelp": "FAQ/Help",
+    "docs": "Docs",
+    "search": "Search"
+  },
+
+  "notification": {
+    "tabs": {
+      "all": "All",
+      "transactions": "Transactions",
+      "governance": "Governance",
+      "systemAlerts": "System Alerts",
+      "promotions": "Promotions"
+    },
+    "title": "Notifications",
+    "markAllAsRead": "Mark All As Read",
+    "clearAll": "Clear All",
+    "noNotificationsAvailable": "No notifications available",
+    "sample": {
+      "swapSuccess": "Swap successful",
+      "swapFailed": "Swap failed",
+      "newProposal": "New governance proposal",
+      "poolUpdate": "Liquidity pool update",
+      "viewTransaction": "View Transaction",
+      "goToProposal": "Go to Proposal"
+    }
+  },
+  "TermsOfUse": {
+    "TermsTitle": "TPay Exchange Terms of Use",
+    "PrivacyPolicy": "By continuing, you agree to our Terms of Use and Privacy Policy.",
+    "IAgree": "I Agree",
+    "FAQs": [
+      {
+        "question": "1. Acceptance of Terms",
+        "answer": "By accessing or using the TPay Digital Exchange platform, you ('User') agree to be bound by these Terms of Use, all applicable laws and regulations, and agree that you are responsible for compliance with any applicable local laws. If you do not agree with any of these terms, you are prohibited from using or accessing this site. The materials contained in this website are protected by applicable copyright and trademark law."
+      },
+      {
+        "question": "2. Use of Services",
+        "answer": "TPay operates as a decentralized protocol that connects users' crypto wallets to facilitate peer-to-peer token swaps, liquidity provisioning, and participation in decentralized governance. TPay is a non-custodial platform; we never take custody of your funds, control your private keys, or manage your trades directly. All transactions occur directly between users on the blockchain via smart contracts."
+      },
+      {
+        "question": "3. Account Security",
+        "answer": "You are solely responsible for maintaining the confidentiality and security of your crypto wallet credentials, private keys, and any associated passwords. TPay Digital Exchange is a non-custodial platform and does not store your private keys or personal funds. We are not responsible for any losses incurred due to compromised wallet security, phishing attempts, or unauthorized access to your account where such incidents are not directly attributable to TPay's platform vulnerabilities."
+      },
+      {
+        "question": "4. Prohibited Activities",
+        "answer": "Users are prohibited from engaging in any activities on or through the TPay platform that are illegal, fraudulent, harmful, or violate these Terms of Use. This includes, but is not limited to: money laundering, terrorist financing, market manipulation (e.g., wash trading), distribution of malware, phishing attempts, unauthorized access to systems, or any activity that could disrupt the integrity or performance of the TPay Protocol or its users."
+      },
+      {
+        "question": "5. Termination",
+        "answer": "TPay Digital Exchange reserves the right to suspend or terminate your access to the platform, or any part thereof, at our sole discretion, without notice, for conduct that we believe violates these Terms of Use or is harmful to other users of the platform, third parties, or TPay itself. Upon termination, your right to use the platform will immediately cease. Sections related to disclaimers, limitation of liability, and governing law shall survive any termination."
+      }
+    ]
+  }
+}

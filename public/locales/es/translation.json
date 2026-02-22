@@ -1,0 +1,200 @@
+{
+  "globalPreferences": "Preferencias globales",
+  "theme": "Tema",
+  "auto": "Automático",
+  "language": "Idioma",
+  "english": "Inglés",
+  "french": "Francés",
+  "spanish": "Español",
+  "Swap anytime": "Cambia en cualquier momento",
+  "anywhere": "en cualquier lugar.",
+  "marketplaceDescription": "Intercambia criptomonedas al instante con TPay Exchange. Seguro. Rápido. Descentralizado.",
+  "marketplaceDescriptionSell":"Vende criptomonedas directamente con fiat o stablecoins. Los fondos se envían a tu billetera al instante.",
+  "marketplaceDescriptionBuy":"Compra criptomonedas directamente con fiat o stablecoins. Los fondos se envían a tu billetera al instante.",
+  "connect": "Conectar",
+  "setting": "configuración",
+  "blog": "Blog",
+  "protocol": "Protocolo",
+  "vote": "Votar",
+  "governance": "Gobernancia",
+  "developers": "Desarrolladoras",
+  "needhelp": "¿Necesitar ayuda?",
+  "helpcenter": "Centro de ayuda",
+  "contactus": "Contacta con nosotras",
+  "legalPrivacy": "Legal y Privacidad",
+  "yourPrivacyChoices": "Tus opciones de privacidad",
+  "privacyPolicy": "Política de privacidad",
+  "termsOfService": "Términos del servicio",
+  "trade": "Comercio",
+  "swap": "Intercambiar",
+  "limit": "Límite",
+  "buy": "Comprar",
+  "sell": "Vender",
+  "explore": "Explorar",
+  "tokens": "Tokens",
+  "pools": "Fondos",
+  "transactions": "Transacciones",
+  "pool": "Fondo",
+  "viewPositions": "Ver posiciones",
+  "createPosition": "Crear posición",
+  "searchPlaceholder": "Buscar tokens y fondos",
+  "about": "Acerca de",
+  "career": "Carrera",
+  "contact": "Contacto",
+  "termsOfUse": "Términos de uso",
+  "rightsReserved": "© 2025 Tpay Exchange. Todos los derechos reservados.",
+  "selecttoken": "Sélectionner un jeton",
+  "getstarted": "Commencer",
+  "search": {
+    "placeholder": "Rechercher des jetons et des pools"
+  },
+  "filters": {
+    "all": "Tout",
+    "token": "Jeton",
+    "pools": "Pools"
+  },
+  "tokens24": {
+    "byVolume": "Jetons par volume 24H"
+  },
+  "pools24": {
+    "byVolume": "Pools par volume 24H"
+  },
+  "actions": {
+    "copyAddress": "Copier l'adresse",
+    "addressCopied": "Adresse copiée !",
+    "swap": "Échanger",
+    "send": "Envoyer",
+    "share": "Partager"
+  },
+  "liquidity": {
+    "title": "Liquidez",
+    "description": "Puedes ganar comisiones de trading proporcionando liquidez para pares de intercambio.",
+    "tabs": {
+      "yourLiquidity": "Tu liquidez",
+      "overview": "Resumen"
+    },
+    "positions": "Tus posiciones"
+  },
+  "emptyLiquidity": {
+    "title": "No se encontró liquidez",
+    "description": "Deposite liquidez para ganar recompensas",
+    "button": "Agregar liquidez"
+  },
+  "liquidityTable": {
+    "pairs": "Pares",
+    "myShare": "Mi participación",
+    "totalLiquidity": "Liquidez total",
+    "apr": "TAE",
+    "earnedFees": "Comisiones ganadas"
+  },
+  "liquidityRow": {
+    "noPair": "Sin par",
+    "noShare": "Sin participación",
+    "noLiquidity": "Sin liquidez",
+    "noApr": "Sin TAE",
+    "noFees": "Sin comisiones"
+  },
+  "buyAnytime":"comprar en cualquier momento",
+  "sellAnytime":"vender en cualquier momento",
+  "settings": {
+    "title": "Configuración",
+    "slippageTolerance": "Tolerancia de deslizamiento",
+    "slippageDesc": "Tu transacción se revertirá si el precio cambia desfavorablemente en más de este porcentaje.",
+    "transactionDeadline": "Plazo de transacción",
+    "transactionDeadlineDesc": "Tu transacción se revertirá si está pendiente por más de este número de minutos.",
+    "interfaceLanguage": "Idioma de la interfaz",
+    "theme": "Tema",
+    "dark": "Oscuro",
+    "light": "Claro",
+    "save": "Guardar"
+  },
+  "wallet": {
+    "title": "Conectar Billetera",
+    "connect": "Conectar",
+    "metamaskDesc": "Conéctate con tu billetera del navegador",
+    "walletconnectDesc": "Conéctate con WalletConnect",
+    "ledgerDesc": "Conéctate con tu billetera de hardware Ledger",
+    "trustDesc": "Conéctate con tu billetera Trust",
+    "coinbaseDesc": "Conéctate con tu billetera Coinbase",
+    "trezorDesc": "Conéctate con tu billetera de hardware Trezor"
+  },
+  "poolAna": {
+    "title": "Análisis del pool",
+    "subtitle": "Métricas detalladas de rendimiento de tu pool de liquidez",
+    "overview": "Resumen del pool",
+    "liquidity": "Liquidez total",
+    "volume24h": "Volumen de trading en 24h",
+    "volume7d": "Volumen de trading en 7d",
+    "apr": "TAE",
+    "historical": "Rendimiento histórico",
+    "liquidityOverTime": "Liquidez a lo largo del tiempo",
+    "volumeOverTime": "Volumen a lo largo del tiempo",
+    "aprOverTime": "TAE a lo largo del tiempo",
+    "last7days": "Últimos 7 días",
+    "contributions": "Contribuciones del usuario",
+    "yourShare": "Tu participación",
+    "liquidityProvided": "Liquidez aportada",
+    "feesEarned": "Comisiones ganadas",
+    "impermanentLoss": "Pérdida impermanente",
+    "composition": "Composición del pool",
+    "tokenRatio": "Proporción de tokens",
+    "current": "Actual",
+    "tokenA": "Token A",
+    "tokenB": "Token B"
+  },
+   "notFound":{
+    "title":"¡Ups! No se pudo encontrar la página que buscas.",
+    "goToHomePage":"Ir a la página de inicio",
+    "faqHelp":"FAQ/Help",
+    "docs":"Preguntas frecuentes/Ayuda",
+    "search":"Buscar"
+  },
+  "notification": {
+    "tabs": {
+      "all": "Toda",
+      "transactions": "Actas",
+      "governance": "Gobernancia",
+      "systemAlerts": "Alertas del sistema",
+      "promotions": "Promociones"
+    },
+    "title": "Notificaciones",
+    "markAllAsRead": "Marcar todo como leído",
+    "clearAll": "Borrar todo",
+    "noNotificationsAvailable": "No hay notificaciones disponibles",
+    "sample": {
+      "swapSuccess": "Intercambio exitosa",
+      "swapFailed": "Intercambio fallido",
+      "newProposal": "Nueva propuesta de gobernanza",
+      "poolUpdate": "Actualización del fondo de liquidez",
+      "viewTransaction": "Ver transacción",
+      "goToProposal": "Ir a la propuesta"
+    }
+  },
+  "TermsOfUse": {
+    "TermsTitle": "Conditions d'utilisation de TPay Exchange",
+    "PrivacyPolicy": "En continuant, vous acceptez nos Conditions d'utilisation et notre Politique de confidentialité.",
+    "IAgree": "J'accepte",
+    "FAQs": [
+      {
+        "question": "1. Acceptation des conditions",
+        "answer": "En accédant ou en utilisant la plateforme TPay Digital Exchange, vous (« utilisateur ») acceptez d'être lié par ces Conditions d'utilisation, toutes les lois et réglementations applicables, et vous acceptez d'être responsable du respect de toute loi locale applicable. Si vous n'êtes pas d'accord avec l'une de ces conditions, il vous est interdit d'utiliser ou d'accéder à ce site. Les documents contenus dans ce site Web sont protégés par les lois applicables sur le droit d'auteur et les marques."
+      },
+      {
+        "question": "2. Utilisation des services",
+        "answer": "TPay fonctionne comme un protocole décentralisé qui connecte les portefeuilles crypto des utilisateurs pour faciliter les échanges de tokens peer-to-peer, la fourniture de liquidité et la participation à la gouvernance décentralisée. TPay est une plateforme non dépositaire ; nous ne prenons jamais la garde de vos fonds, ne contrôlons pas vos clés privées et ne gérons pas directement vos transactions. Toutes les transactions se déroulent directement entre les utilisateurs sur la blockchain via des contrats intelligents."
+      },
+      {
+        "question": "3. Sécurité du compte",
+        "answer": "Vous êtes seul responsable du maintien de la confidentialité et de la sécurité des identifiants de votre portefeuille crypto, de vos clés privées et de tous mots de passe associés. TPay Digital Exchange est une plateforme non dépositaire et ne stocke pas vos clés privées ni vos fonds personnels. Nous ne sommes pas responsables des pertes dues à la compromission de la sécurité du portefeuille, aux tentatives de phishing ou aux accès non autorisés à votre compte lorsque ces incidents ne sont pas directement imputables aux vulnérabilités de la plateforme TPay."
+      },
+      {
+        "question": "4. Activités interdites",
+        "answer": "Les utilisateurs ne sont pas autorisés à s'engager dans des activités illégales, frauduleuses, nuisibles ou violant ces Conditions d'utilisation sur ou via la plateforme TPay. Cela inclut, mais sans s'y limiter : le blanchiment d'argent, le financement du terrorisme, la manipulation de marché (par ex. wash trading), la distribution de logiciels malveillants, les tentatives de phishing, l'accès non autorisé aux systèmes, ou toute activité pouvant perturber l'intégrité ou les performances du protocole TPay ou de ses utilisateurs."
+      },
+      {
+        "question": "5. Résiliation",
+        "answer": "TPay Digital Exchange se réserve le droit de suspendre ou de résilier votre accès à la plateforme, ou à toute partie de celle-ci, à sa seule discrétion, sans préavis, pour un comportement que nous estimons violer ces Conditions d'utilisation ou être préjudiciable à d'autres utilisateurs de la plateforme, des tiers ou à TPay lui-même. Lors de la résiliation, votre droit d'utiliser la plateforme cessera immédiatement. Les sections relatives aux exclusions de responsabilité, à la limitation de responsabilité et au droit applicable survivront à toute résiliation."
+      }
+    ]
+  }
+}
